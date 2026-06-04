@@ -1,0 +1,25 @@
+# symc_v0.10
+x64-linux      symc       507672
+x64-linux      sigil      535672
+x64-macos      symc       507672
+x64-macos      sigil      535672
+x64-windows    symc.exe   509440
+x64-windows    sigil.exe  536064
+x64-uefi       symc.efi   507904
+x64-uefi       sigil.efi  534528
+x64-freebsd    symc       507672
+x64-freebsd    sigil      535672
+arm64-linux    symc       519952
+arm64-linux    sigil      543856
+arm64-macos    symc       519952
+arm64-macos    sigil      543856
+ios-arm64      symc       519952
+ios-arm64      sigil      543856
+android-arm64  symc       519976
+android-arm64  sigil      543880
+riscv64-linux  symc       499472
+riscv64-linux  sigil      519280
+loongarch64    symc       499472
+loongarch64    sigil      523376
+wasm32         symc.wasm  298962
+wasm32         sigil.wasm 313177
